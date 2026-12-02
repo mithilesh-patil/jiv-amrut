@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>જીવામૃત અને દશપર્ણી અર્ક</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@600;700;800&family=Hind+Vadodara:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, proud school-exhibition project, clear and simple for anyone scanning a QR at the stall.
+   IDEA: a field notebook from a natural farm — soil, leaves, jaggery.
+   PICTURE: the student's own poster and video, large, side by side, each with a save button.
+   COLOUR and TYPE: leaf green dominant, soil brown support, jaggery amber accent; Baloo Bhai 2 + Hind Vadodara.
+   LAYOUT: green hero band, media first, then numbered-free sections with clear Gujarati headings, chain diagram, footer. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfaf5,#121a12);--ink:light-dark(#1d2a1b,#e9efe4);--mute:light-dark(#5b6857,#a9b8a3);
+--leaf:light-dark(#2f7d32,#6cc070);--leafd:light-dark(#1f5a23,#2d5a2f);--soil:light-dark(#6b4423,#c99a6b);
+--amber:light-dark(#e8a317,#f0b73a);--card:light-dark(#ffffff,#1a251a);--line:light-dark(#e2e6da,#2b3a2a);--soilbg:light-dark(#f3ebe0,#231b14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Hind Vadodara","Noto Sans Gujarati",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo Bhai 2","Hind Vadodara",sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* hero */
+.hero{background:var(--leafd);color:#f4f8ef;padding-bottom:clamp(90px,10vw,130px);position:relative;overflow:hidden}
+:root .hero{background:linear-gradient(160deg,#2f7d32,#1f5a23 70%)}
+.hero .tag{display:inline-block;background:var(--amber);color:#2a1a00;font-weight:600;border-radius:99px;padding:4px 14px;font-size:15px}
+.hero h1{font-size:clamp(34px,6vw,58px);margin:14px 0 10px;color:#fff}
+.hero p.sutra{font-size:clamp(19px,2.4vw,24px);margin:0;color:#e7f3df;font-weight:500}
+.leafart{position:absolute;right:-30px;top:-20px;width:min(42vw,360px);opacity:.18;pointer-events:none}
+/* nav */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;color:var(--leaf);text-decoration:none;font-weight:600;padding:8px 14px;border-radius:99px;border:1px solid var(--line);font-size:15px;min-height:44px;display:flex;align-items:center}
+nav.scroll a:focus-visible,.dl:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+/* media */
+.media{margin-top:calc(-1 * clamp(70px,8vw,110px));position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(16px,2.5vw,28px);align-items:start}
+.mcard{background:var(--card);border-radius:18px;box-shadow:0 10px 30px rgba(20,40,15,.18);overflow:hidden;border:1px solid var(--line)}
+.mcard img,.mcard video{display:block;width:100%;height:auto;background:#000}
+.mcard video{max-height:min(78vh,720px);object-fit:contain}
+.mcard .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 16px}
+.mcard .bar h3{font-size:20px}
+.dl{text-decoration:none;font:600 16px/1 "Hind Vadodara",sans-serif;background:var(--amber);color:#2a1a00;border:0;border-radius:12px;padding:0 18px;min-height:44px;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:8px}
+.dl:hover{filter:brightness(1.05)}
+
+.note{font-size:14px;color:var(--mute);padding:0 16px 14px;margin:0}
+@media(max-width:760px){.media{grid-template-columns:minmax(0,1fr)}}
+/* content */
+section h2{font-size:clamp(26px,3.4vw,36px);color:var(--leaf);margin-bottom:14px}
+.prose{max-width:70ch}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.box h3{font-size:22px;margin-bottom:8px;color:var(--soil)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 30px;position:relative;border-bottom:1px dashed var(--line)}
+ul.ck li:last-child{border-bottom:0}
+ul.ck li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:0 10px 0 10px;background:var(--leaf)}
+ul.ing li{display:flex;justify-content:space-between;gap:12px}
+ul.ing b{white-space:nowrap;color:var(--soil);font-weight:600}
+ol.aims{margin:0;padding-left:1.4em}ol.aims li{margin:6px 0}
+.soil{background:var(--soilbg)}
+.step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.step .dot{width:44px;height:44px;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;font:700 20px "Baloo Bhai 2",sans-serif}
+/* chain */
+.chain{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin-top:10px}
+.chain span{background:var(--card);border:2px solid var(--leaf);border-radius:99px;padding:10px 18px;font-weight:600;font-size:18px}
+.chain i{font-style:normal;color:var(--amber);font-size:24px;font-weight:700}
+@media(max-width:900px){.chain{flex-direction:column;gap:4px}.chain span{min-width:min(100%,260px)}.chain i{transform:rotate(90deg)}}
+@media(max-width:420px){body{font-size:16px}.box{padding:16px}.step{gap:10px}.step .dot{width:34px;height:34px;font-size:17px}.mcard .bar{padding:12px}.dl{flex:1;justify-content:center}}
+.motto{background:var(--leafd);color:#fff;text-align:center}
+:root .motto{background:#1f5a23}
+.motto p{font:700 clamp(22px,3vw,32px)/1.3 "Baloo Bhai 2",sans-serif;margin:0}
+footer{font-size:14px;color:var(--mute);text-align:center}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#1d2a1b;color:#fff;padding:10px 18px;border-radius:12px;font-size:15px;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;text-align:center}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <svg class="leafart" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 190C100 120 60 70 10 50c60-10 110 30 90 140z" fill="#fff"/><path d="M100 190C100 110 140 60 190 30c-20 70-50 120-90 160z" fill="#fff"/></svg>
+  <div class="wrap">
+    <span class="tag">Health &amp; Hygiene (આરોગ્ય અને સ્વચ્છતા)</span>
+    <h1>🌱 જીવામૃત અને દશપર્ણી અર્ક</h1>
+    <p class="sutra">“સ્વસ્થ માટી, સ્વસ્થ અન્ન અને સ્વસ્થ માનવ”</p>
+  </div>
+</header>
+
+<div class="band" style="padding-top:0">
+  <div class="wrap media">
+    <figure class="mcard" style="margin:0">
+      <img src="poster.jpg" alt="દશપર્ણી અર્ક અને જીવામૃત પ્રોજેક્ટ મોડેલ" width="1312" height="1199">
+      <div class="bar"><h3>પ્રોજેક્ટ મોડેલ (ફોટો)</h3><a class="dl" href="poster.jpg" download="Jivamrut-Dashparni-Project.jpg">⬇ ફોટો ડાઉનલોડ</a></div>
+    </figure>
+    <figure class="mcard" style="margin:0">
+      <video src="video.mp4" poster="thumb-video.jpg" controls playsinline preload="metadata"></video>
+      <div class="bar"><h3>પ્રોજેક્ટ વીડિયો</h3><a class="dl" href="video.mp4" download="Jivamrut-Dashparni-Project.mp4">⬇ વીડિયો ડાઉનલોડ</a></div>
+      <p class="note">iPhone પર: ફોટો પર લાંબું દબાવીને “Save image” પસંદ કરો; વીડિયો માટે ⋮ / શેર મેનુમાંથી “Download/Save” પસંદ કરો.</p>
+    </figure>
+  </div>
+</div>
+
+<nav class="scroll" aria-label="વિભાગો">
+  <a href="#intro">પ્રસ્તાવના</a><a href="#material">સાધન સામગ્રી</a><a href="#aims">હેતુ</a><a href="#method">કાર્યપદ્ધતિ</a><a href="#uses">ઉપયોગિતા</a><a href="#link">આરોગ્ય સાથે સંબંધ</a>
+</nav>
+
+<main>
+<section id="intro" class="band"><div class="wrap">
+  <h2>૧. પ્રસ્તાવના</h2>
+  <p class="prose">આરોગ્ય અને સ્વચ્છતા માત્ર વ્યક્તિગત સ્વચ્છતા પૂરતી મર્યાદિત નથી, પરંતુ આપણે જે ખોરાક લઈએ છીએ અને જે પર્યાવરણમાં રહીએ છીએ તેની સાથે પણ તેનો સીધો સંબંધ છે. ખેતીમાં કુદરતી પદ્ધતિઓનો ઉપયોગ કરીને જમીન, પાણી અને પર્યાવરણનું જતન કરી શકાય છે. જીવામૃત જમીનની જૈવિક પ્રક્રિયાઓને પ્રોત્સાહન આપવા માટે અને દશપર્ણી અર્ક કેટલાક પાક-નુકસાનકારક જીવાતોના નિયંત્રણમાં મદદરૂપ કુદરતી દ્રાવણ તરીકે ઉપયોગમાં લેવાય છે. આ પ્રોજેક્ટ દ્વારા સ્વસ્થ માટી, સ્વચ્છ પર્યાવરણ અને સુરક્ષિત ખોરાક વચ્ચેનો સંબંધ સમજવાનો પ્રયાસ કરવામાં આવ્યો છે.</p>
+</div></section>
+
+<section id="material" class="band soil"><div class="wrap">
+  <h2>૨. સાધન સામગ્રી</h2>
+  <div class="grid2">
+    <div class="box"><h3>🌿 જીવામૃત માટે</h3>
+      <ul class="ck ing">
+        <li>ગાયનું તાજું છાણ <b>૧૦ કિલો</b></li><li>ગૌમૂત્ર <b>૧૦ લિટર</b></li><li>ગોળ <b>૧ કિલો</b></li>
+        <li>ચણા/મગનો લોટ <b>૧ કિલો</b></li><li>વડ અથવા શેઢાની ઝાડ નીચેની માટી <b>૧ મુઠ્ઠી</b></li>
+        <li>પાણી <b>૨૦૦ લિટર</b></li><li>મોટું પ્લાસ્ટિકનું ડ્રમ</li>
+      </ul></div>
+    <div class="box"><h3>🍃 દશપર્ણી અર્ક માટે</h3>
+      <ul class="ck">
+        <li>લીમડો, કરંજ, આકડો, ધતુરો</li><li>સીતાફળના પાન, પપૈયાના પાન</li><li>એરંડાના પાન, જામફળના પાન</li>
+        <li>ગળો વગેરે ઉપલબ્ધ પાન</li><li>ગૌમૂત્ર અને પાણી</li><li>મોટું વાસણ/ડ્રમ</li>
+      </ul></div>
+  </div>
+</div></section>
+
+<section id="aims" class="band"><div class="wrap">
+  <h2>૩. પ્રોજેક્ટનો હેતુ</h2>
+  <ol class="aims prose">
+    <li>પ્રાકૃતિક ખેતી અને Health &amp; Hygiene વચ્ચેનો સંબંધ સમજવો.</li>
+    <li>જમીનનું સ્વાસ્થ્ય જાળવવાના કુદરતી ઉપાયો જાણવા.</li>
+    <li>પાકમાં જીવાત નિયંત્રણ માટે કુદરતી વિકલ્પ વિશે માહિતી મેળવવી.</li>
+    <li>રાસાયણિક પદાર્થોના બિનજરૂરી ઉપયોગને ઘટાડવા અંગે જાગૃતિ લાવવી.</li>
+    <li>સ્વચ્છ પર્યાવરણ અને સુરક્ષિત ખોરાકનું મહત્વ સમજવું.</li>
+    <li>સ્થાનિક અને કુદરતી સંસાધનોનો યોગ્ય ઉપયોગ શીખવો.</li>
+    <li><b>“સ્વસ્થ માટી → સ્વસ્થ અન્ન → સ્વસ્થ માનવ”</b>નો સંદેશ સમાજ સુધી પહોંચાડવો.</li>
+  </ol>
+</div></section>
+
+<section id="method" class="band soil"><div class="wrap">
+  <h2>૪. કાર્યપદ્ધતિ</h2>
+  <div class="grid2">
+    <div class="box step"><div class="dot">A</div><div><h3>🌱 જીવામૃત બનાવવાની રીત</h3>
+      <p style="margin:0">૨૦૦ લિટર પાણી ભરેલા ડ્રમમાં ૧૦ કિલો ગાયનું તાજું છાણ, ૧૦ લિટર ગૌમૂત્ર, ૧ કિલો ગોળ, ૧ કિલો ચણા/મગનો લોટ અને એક મુઠ્ઠી સ્થાનિક માટી ઉમેરવામાં આવે છે. મિશ્રણને સારી રીતે હલાવવામાં આવે છે. તેને છાયાવાળી જગ્યાએ રાખીને સમયાંતરે હલાવવામાં આવે છે. તૈયાર થયેલા જીવામૃતનો ઉપયોગ ખેતીમાં જમીન અથવા સિંચાઈ સાથે કરવામાં આવે છે.</p></div></div>
+    <div class="box step"><div class="dot">B</div><div><h3>🍃 દશપર્ણી અર્ક બનાવવાની રીત</h3>
+      <p style="margin:0">વિવિધ કડવા અથવા સુગંધિત પાનને બારીક કાપીને ગૌમૂત્ર અને પાણી સાથે વાસણમાં ભેળવવામાં આવે છે. મિશ્રણને ઢાંકીને થોડા દિવસ રાખવામાં આવે છે અને સમયાંતરે હલાવવામાં આવે છે. ત્યારબાદ તેને ગાળીને યોગ્ય પ્રમાણમાં પાણી સાથે પાતળું કરવામાં આવે છે અને પાક પર છંટકાવ માટે ઉપયોગમાં લેવામાં આવે છે.</p></div></div>
+  </div>
+</div></section>
+
+<section id="uses" class="band"><div class="wrap">
+  <h2>૫. ઉપયોગિતા</h2>
+  <div class="grid2">
+    <div class="box"><h3>🌱 જીવામૃતની ઉપયોગિતા</h3><ul class="ck">
+      <li>જમીનમાં રહેલા ઉપયોગી સૂક્ષ્મજીવોની પ્રવૃત્તિને પ્રોત્સાહન આપવામાં મદદ કરે છે.</li>
+      <li>જમીનની જૈવિક ગુણવત્તા જાળવવામાં મદદરૂપ થઈ શકે છે.</li>
+      <li>છોડને પોષક તત્ત્વો ઉપલબ્ધ થવાની પ્રક્રિયાને સહાય કરે છે.</li>
+      <li>સ્થાનિક સામગ્રીમાંથી તૈયાર કરી શકાય છે.</li>
+      <li>પ્રાકૃતિક ખેતી અંગે જાગૃતિ વધારવામાં મદદ કરે છે.</li></ul></div>
+    <div class="box"><h3>🍃 દશપર્ણી અર્કની ઉપયોગિતા</h3><ul class="ck">
+      <li>કેટલાક નુકસાનકારક જીવાતોના નિયંત્રણમાં મદદરૂપ કુદરતી વિકલ્પ છે.</li>
+      <li>પાકના રક્ષણ માટે વનસ્પતિ આધારિત ઉપાય તરીકે ઉપયોગ કરી શકાય છે.</li>
+      <li>સ્થાનિક રીતે ઉપલબ્ધ પાનનો ઉપયોગ થાય છે.</li>
+      <li>રાસાયણિક જંતુનાશકોનો ઉપયોગ ઘટાડવામાં મદદરૂપ થઈ શકે છે.</li>
+      <li>પર્યાવરણને ધ્યાનમાં રાખીને ખેતી કરવાની જાગૃતિ લાવે છે.</li></ul></div>
+  </div>
+</div></section>
+
+<section id="link" class="band soil"><div class="wrap" style="text-align:center">
+  <h2>🌍 Health &amp; Hygiene સાથેનો મુખ્ય સંબંધ</h2>
+  <div class="chain"><span>સ્વચ્છ માટી</span><i>→</i><span>સ્વસ્થ પાક</span><i>→</i><span>સુરક્ષિત ખોરાક</span><i>→</i><span>સ્વસ્થ માનવ</span><i>→</i><span>સ્વચ્છ પર્યાવરણ</span></div>
+</div></section>
+
+
+
+<div class="band motto"><p>“સ્વસ્થ માટી, સ્વસ્થ અન્ન અને સ્વસ્થ માનવ”</p></div>
+</main>
+<footer class="band">પ્રોજેક્ટ : જીવામૃત અને દશપર્ણી અર્ક · વિષય : Health &amp; Hygiene</footer>
+</body>
+</html>
